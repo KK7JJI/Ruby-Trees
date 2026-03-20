@@ -49,22 +49,22 @@ Some specifics to the BST:
 ## Exercise: Binary Search Tree (BST)
 
 Develop a binary search tree in Ruby with the following methods:
-- initialize: Create a new empty tree.
-- insert: Add a new node to the tree.
-- delete: Remove the first node found having the specified value
-- min: Return the minimum value stored in the tree.
-- max: Return the maximum value stored in the tree.
-- from_array: accepts an array of values and returns a BST
-- to_a: return a list containing all tree values sorted in increasing order.
-- to_s: return a string representation of the tree.
-- find: find and return a node in the tree.
-- includes?: does the tree contain the specified data?
-- empty?: is the tree empty?
-- size: count the number of nodes in the tree
-- height: return the height of the tree.
+- #initialize: Create a new empty tree.
+- #insert: Add a new node to the tree.
+- #delete: Remove the first node found having the specified value
+- #min: Return the minimum value stored in the tree.
+- #max: Return the maximum value stored in the tree.
+- #from_array: accepts an array of values and returns a BST
+- #to_a: return a list containing all tree values sorted in increasing order.
+- #to_s: return a string representation of the tree.
+- #find: find and return a node in the tree.
+- #includes?: does the tree contain the specified data?
+- #empty?: is the tree empty?
+- #size: count the number of nodes in the tree
+- #height: return the height of the tree.
 
 ## Optional, but cool
-- implement "each"
-- is_BST?
-- pp: pretty print.  Print an ascii representation of the tree "sideways".
+- #each: implement "each"
+- #is_BST?
+- #pp: pretty print.  Print an ascii representation of the tree "sideways".
 
